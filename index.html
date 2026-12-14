@@ -286,6 +286,41 @@ h2 {
 .contact h2 {margin-bottom:10px}
 .contact p {font-size:13px;max-width:500px}
 .contact .btn {background:var(--navy);color:white}
+.social-links {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-top:22px;
+}
+
+.social-links a {
+  width:38px;
+  height:38px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:var(--navy);
+  transition:all .3s ease;
+}
+
+.social-links a:hover {
+  background:var(--lime);
+  transform:translateY(-4px);
+}
+
+.social-links img {
+  width:17px;
+  height:17px;
+  object-fit:contain;
+}
+
+@media(max-width:700px) {
+  .social-links {
+    gap:10px;
+  }
+}
+  
 footer {padding:25px 0;color:#aebbd0;font-size:10px}
 @media(max-width:700px) {
   .links {gap:10px;font-size:9px;flex-wrap:wrap;justify-content:flex-end}
@@ -519,6 +554,30 @@ footer {padding:25px 0;color:#aebbd0;font-size:10px}
 <div class="contact">
 <div><div class="label">Let's connect</div><h2>Have an idea?<br>Let's make it happen.</h2>
 <p>Open to opportunities and collaborations in UI/UX design, business analysis, and creative multimedia.</p></div>
+  <div class="social-links">
+
+  <a href="https://www.instagram.com/bglllchy/?hl=id"
+     target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="Instagram">
+  </a>
+
+  <a href="https://drive.google.com/drive/folders/1-NTQBR2Ubnlx2X1BIquWr6ALNgOLOTW-?usp=sharing"
+     target="_blank" rel="noopener noreferrer" aria-label="Google Drive">
+    <img src="https://cdn.simpleicons.org/googledrive/FFFFFF" alt="Google Drive">
+  </a>
+
+  <a href="https://abigaillck.github.io/AbigailCkasih/"
+     target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub">
+  </a>
+
+  <a href="https://www.linkedin.com/in/abigailckasih/"
+     target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+    <img src="https://cdn.simpleicons.org/linkedin/FFFFFF" alt="LinkedIn">
+  </a>
+
+</div>
+  
 <a class="btn" href="mailto:cahayakasihabigail@gmail.com">Contact me ↗</a>
 </div>
 </div>
