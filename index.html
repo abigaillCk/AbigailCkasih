@@ -288,39 +288,38 @@ h2 {
 .contact .btn {background:var(--navy);color:white}
 .social-links {
   display:flex;
-  align-items:center;
-  gap:12px;
+  flex-wrap:wrap;
+  gap:10px;
   margin-top:22px;
 }
 
 .social-links a {
-  width:38px;
-  height:38px;
   display:flex;
   align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  background:var(--navy);
-  transition:all .3s ease;
-}
-
-.social-links a:hover {
-  background:var(--lime);
-  transform:translateY(-4px);
+  gap:7px;
+  padding:8px 13px;
+  border:1px solid #07172e55;
+  border-radius:30px;
+  color:var(--navy);
+  font-size:11px;
+  font-weight:700;
+  transition:.3s ease;
 }
 
 .social-links img {
-  width:17px;
-  height:17px;
-  object-fit:contain;
+  width:15px;
+  height:15px;
 }
 
-@media(max-width:700px) {
-  .social-links {
-    gap:10px;
-  }
+.social-links a:hover {
+  background:var(--navy);
+  color:white;
+  transform:translateY(-3px);
 }
-  
+
+.social-links a:hover img {
+  filter:brightness(0) invert(1);
+}
 footer {padding:25px 0;color:#aebbd0;font-size:10px}
 @media(max-width:700px) {
   .links {gap:10px;font-size:9px;flex-wrap:wrap;justify-content:flex-end}
@@ -554,28 +553,27 @@ footer {padding:25px 0;color:#aebbd0;font-size:10px}
 <div class="contact">
 <div><div class="label">Let's connect</div><h2>Have an idea?<br>Let's make it happen.</h2>
 <p>Open to opportunities and collaborations in UI/UX design, business analysis, and creative multimedia.</p></div>
-  <div class="social-links">
-
-  <a href="https://www.instagram.com/bglllchy/?hl=id"
-     target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-    <img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="Instagram">
+  
+<div class="social-links">
+  <a href="https://www.instagram.com/bglllchy/" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/07172E" alt="">
+    Instagram ↗
   </a>
 
-  <a href="https://drive.google.com/drive/folders/1-NTQBR2Ubnlx2X1BIquWr6ALNgOLOTW-?usp=sharing"
-     target="_blank" rel="noopener noreferrer" aria-label="Google Drive">
-    <img src="https://cdn.simpleicons.org/googledrive/FFFFFF" alt="Google Drive">
+  <a href="https://drive.google.com/drive/folders/1-NTQBR2Ubnlx2X1BIquWr6ALNgOLOTW-?usp=sharing" target="_blank">
+    <img src="https://cdn.simpleicons.org/googledrive/07172E" alt="">
+    Drive ↗
   </a>
 
-  <a href="https://abigaillck.github.io/AbigailCkasih/"
-     target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub">
+  <a href="https://abigaillck.github.io/AbigailCkasih/" target="_blank">
+    <img src="https://cdn.simpleicons.org/github/07172E" alt="">
+    GitHub ↗
   </a>
 
-  <a href="https://www.linkedin.com/in/abigailckasih/"
-     target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-    <img src="https://cdn.simpleicons.org/linkedin/FFFFFF" alt="LinkedIn">
+  <a href="https://www.linkedin.com/in/abigailckasih/" target="_blank">
+    <img src="https://cdn.simpleicons.org/linkedin/07172E" alt="">
+    LinkedIn ↗
   </a>
-
 </div>
   
 <a class="btn" href="mailto:cahayakasihabigail@gmail.com">Contact me ↗</a>
