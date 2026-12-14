@@ -1,43 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio of Abigail Cahaya Kasih — UI/UX Designer and Creative Multimedia.">
-<title>Abigail Cahaya Kasih | Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#17212b;--muted:#65727d;--paper:#f7f8f6;--white:#fff;--line:#e5e9e7;--accent:#527d78;--accent2:#dce9e5;--dark:#1c2b2a;--warm:#e9e3d9;--radius:22px;--shadow:0 18px 55px rgba(25,43,41,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.nav{position:sticky;top:0;z-index:20;background:rgba(247,248,246,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,233,231,.8)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 17px Manrope,sans-serif;letter-spacing:-.6px}.brand span{color:var(--accent)}.links{display:flex;gap:27px;align-items:center;font-size:13px;color:#53616a}.links a:hover{color:var(--accent)}.pill{display:inline-flex;align-items:center;gap:8px;padding:11px 17px;border-radius:999px;background:var(--dark);color:white;font-size:13px;font-weight:700}.hero{padding:92px 0 78px;display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:700}.hero h1{font:800 clamp(42px,6vw,72px)/1.08 Manrope,sans-serif;letter-spacing:-3.6px;margin:20px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:17px;color:var(--muted);max-width:600px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.outline{display:inline-flex;padding:10px 17px;border:1px solid #cbd4d0;border-radius:999px;font-size:13px;font-weight:700}.portrait{min-height:390px;border-radius:30px;background:linear-gradient(145deg,#dce9e5,#e9e3d9 70%);position:relative;overflow:hidden;display:grid;place-items:center}.portrait:before,.portrait:after{content:"";position:absolute;border:1px solid rgba(82,125,120,.25);border-radius:50%}.portrait:before{width:290px;height:290px}.portrait:after{width:370px;height:370px}.portraitbox{position:relative;z-index:1;text-align:center;color:#49645f;padding:25px}.portraitbox b{display:block;font:800 64px Manrope,sans-serif;letter-spacing:-5px}.portraitbox small{font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.section{padding:76px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}.kicker{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:1.8px;text-transform:uppercase}.section h2{font:800 clamp(30px,4vw,43px)/1.15 Manrope,sans-serif;letter-spacing:-1.8px;margin:8px 0 0}.sectionhead p{color:var(--muted);max-width:430px;margin:0;font-size:14px}.about{background:var(--white)}.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.aboutcopy{font-size:16px;color:var(--muted)}.aboutcopy strong{color:var(--ink)}.factgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:var(--paper);border:1px solid var(--line);padding:20px;border-radius:16px}.fact b{display:block;font:700 15px Manrope}.fact span{font-size:12px;color:var(--muted)}.skillsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{padding:24px;border-radius:18px;background:white;border:1px solid var(--line)}.skill .num{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:1px}.skill h3{font:700 18px Manrope;margin:12px 0}.skill p{font-size:13px;color:var(--muted);margin:0}.taglist{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}.tag{font-size:11px;background:#f0f4f2;padding:6px 9px;border-radius:7px;color:#4e625d}.projects{background:#eef2ef}.projectgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden}.projectvisual{height:235px;background:linear-gradient(135deg,#dce9e5,#c5d6d0);display:flex;align-items:center;justify-content:center;padding:22px;position:relative}.projectvisual.dark{background:linear-gradient(135deg,#263d3a,#688a80)}.projectvisual.warm{background:linear-gradient(135deg,#eee6d9,#d6c6ae)}.mock{width:83%;height:80%;background:#fff;border-radius:10px;box-shadow:0 15px 35px #1b302b22;padding:13px;display:flex;gap:8px}.mockside{width:22%;background:#edf2f0;border-radius:4px}.mockmain{flex:1}.mockbar{height:10px;width:50%;background:#d9e4df;border-radius:3px;margin:3px 0 12px}.mockcards{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.mockcards i{height:38px;background:#edf2f0;border-radius:4px}.mockline{height:50px;background:#f4f6f5;margin-top:8px;border-radius:4px}.visualnote{color:#46645d;font-size:11px;text-align:center;max-width:220px}.visualnote strong{display:block;font:800 24px Manrope;margin-bottom:7px}.projectbody{padding:23px}.projectmeta{font-size:10px;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:1.3px}.project h3{font:700 20px Manrope;margin:8px 0}.project p{font-size:13px;color:var(--muted);margin:0}.projectfoot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:12px;color:var(--accent);font-weight:700}.creativegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.creative{border-radius:18px;overflow:hidden;background:white;border:1px solid var(--line)}.creativevisual{height:190px;display:grid;place-items:center;text-align:center;padding:20px;background:linear-gradient(135deg,#d9e4df,#aebfb7);color:#36534d}.creative:nth-child(2) .creativevisual{background:linear-gradient(135deg,#eee4d7,#c9b69e);color:#685644}.creative:nth-child(3) .creativevisual{background:linear-gradient(135deg,#d9dce8,#aeb7ce);color:#4c5573}.creativevisual span{font:800 20px Manrope}.creativebody{padding:18px}.creativebody h3{font:700 16px Manrope;margin:0 0 5px}.creativebody p{font-size:12px;color:var(--muted);margin:0}.timeline{border-left:1px solid #cbd7d2;margin-left:8px;padding-left:28px;display:grid;gap:25px}.entry{position:relative}.entry:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--accent);left:-34px;top:7px;box-shadow:0 0 0 5px var(--accent2)}.entry small{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:1px;text-transform:uppercase}.entry h3{font:700 18px Manrope;margin:5px 0}.entry p{font-size:13px;color:var(--muted);margin:0;max-width:760px}.experience{background:white}.orggrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.org{padding:20px;border:1px solid var(--line);border-radius:16px}.org h3{font:700 16px Manrope;margin:0 0 5px}.org p{font-size:12px;color:var(--muted);margin:0}.contact{background:var(--dark);color:white;padding:75px 0}.contact .kicker{color:#a9c7bd}.contact h2{font:800 clamp(32px,5vw,52px)/1.1 Manrope;letter-spacing:-2px;margin:10px 0 15px}.contact p{color:#c4d0cc;max-width:530px}.contactrow{display:flex;justify-content:space-between;align-items:end;gap:30px}.contact .pill{background:#dce9e5;color:var(--dark)}footer{padding:20px 0;color:#8b9792;font-size:11px;display:flex;justify-content:space-between}.note{font-size:11px;color:#7d8983;margin-top:22px}.mobile{display:none}
-@media(max-width:800px){.links{display:none}.mobile{display:block}.hero{grid-template-columns:1fr;gap:35px;padding:65px 0}.portrait{min-height:280px}.aboutgrid{grid-template-columns:1fr;gap:28px}.skillsgrid{grid-template-columns:1fr 1fr}.projectgrid{grid-template-columns:1fr}.creativegrid{grid-template-columns:1fr 1fr}.sectionhead{display:block}.sectionhead p{margin-top:12px}.contactrow{display:block}.contactrow .pill{margin-top:15px}}
-@media(max-width:520px){.wrap{width:min(100% - 30px,1120px)}.skillsgrid,.creativegrid,.orggrid{grid-template-columns:1fr}.section{padding:56px 0}.hero h1{letter-spacing:-2px}.factgrid{gap:8px}.fact{padding:14px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Abigail Cahaya Kasih — Information Systems Graduate, UI/UX Designer and Business Analysis enthusiast.">
+  <title>Abigail Cahaya Kasih | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#182536;--muted:#64748b;--blue:#4169a1;--blue2:#dce8f6;--paper:#f7f9fc;--line:#e5eaf1;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.2;margin:0 0 14px}p{margin:0 0 14px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Manrope;font-weight:800;letter-spacing:-.5px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:22px;align-items:center}.navlinks a{font-size:13px;color:#526174;text-decoration:none;font-weight:600}.navlinks a:hover{color:var(--blue)}
+    .menu{display:none;background:none;border:0;font-size:24px;color:var(--ink)}
+    .hero{padding:82px 0 76px;background:linear-gradient(125deg,#edf3fa 0%,#f8fafd 58%,#e7eef8 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:60px;align-items:center}.eyebrow{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,68px);letter-spacing:-2.8px;margin:15px 0 18px}.hero p{font-size:17px;color:#536276;max-width:650px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:700;font-size:13px;border:1px solid var(--blue);background:var(--blue);color:white}.btn.secondary{background:transparent;color:var(--blue)}
+    .portrait{width:min(100%,330px);aspect-ratio:4/5;border-radius:22px;background:#dce6f2;border:8px solid rgba(255,255,255,.75);box-shadow:0 22px 60px #243d5b20;overflow:hidden;margin:auto;position:relative}
+    .portrait img,.work-img img{width:100%;height:100%;object-fit:cover;display:block}.img-placeholder{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px;color:#60738c;font-size:13px;background:linear-gradient(145deg,#e7eef7,#d6e2f0)}
+    section{padding:76px 0}.section-head{max-width:660px;margin-bottom:34px}.section-head h2{font-size:clamp(28px,4vw,38px);letter-spacing:-1.2px}.section-head p{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px}.about-copy{font-size:15px;color:#536276}.quick-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact,.card,.timeline-item,.skill-card,.certificate{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px}.fact strong{display:block;font-family:Manrope;font-size:21px}.fact span{font-size:12px;color:var(--muted)}
+    .soft{background:#f0f4f9}.timeline{display:grid;gap:15px}.timeline-item{display:grid;grid-template-columns:190px 1fr;gap:25px}.date{font-size:12px;color:var(--blue);font-weight:700}.timeline-item h3{font-size:18px;margin-bottom:4px}.org,.sub{color:var(--muted);font-size:13px;margin-bottom:12px}.timeline-item ul{margin:0;padding-left:18px;color:#59687a;font-size:14px}.timeline-item li{margin:5px 0}
+    .project-grid,.creative-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project-card{overflow:hidden;padding:0}.work-img{height:230px;background:#e3ebf5;overflow:hidden}.work-img .img-placeholder{min-height:230px}.project-body{padding:22px}.tag{display:inline-block;background:#edf3fa;color:#42658e;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:700;margin:0 5px 8px 0}.project-body h3{font-size:19px}.project-body p{color:var(--muted);font-size:14px}
+    .creative-grid{grid-template-columns:repeat(3,1fr)}.creative-card{overflow:hidden;padding:0}.creative-card .work-img{height:180px}.creative-card .project-body{padding:16px}.creative-card h3{font-size:15px}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card h3{font-size:16px}.skill-card p{font-size:13px;color:var(--muted);margin:0}
+    .org-grid,.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.card h3{font-size:17px}.card p{font-size:13px;color:var(--muted)}
+    .contact{background:#182536;color:white}.contact .section-head p{color:#c2ccda}.contact-grid{display:flex;flex-wrap:wrap;gap:14px}.contact a{color:white;text-decoration:none;border:1px solid #526174;border-radius:9px;padding:12px 16px;font-size:13px}.contact a:hover{background:#2a3c52}
+    footer{padding:22px 0;color:#8793a3;font-size:12px;text-align:center;background:#142131}
+    @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero-grid{gap:35px}.portrait{width:230px;grid-row:1}.timeline-item{grid-template-columns:1fr;gap:8px}.skills-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}}
+    @media(max-width:560px){section{padding:58px 0}.wrap{width:min(100% - 30px,1120px)}.project-grid,.creative-grid,.org-grid,.cert-grid,.skills-grid{grid-template-columns:1fr}.hero{padding:55px 0}.quick-facts{grid-template-columns:1fr 1fr}h1{letter-spacing:-1.8px}}
+  </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap navin"><a class="brand" href="#home">ABIGAIL<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div><a class="pill mobile" href="#contact">Let's connect ↗</a></div></nav>
-<main id="home">
-<section class="wrap hero"><div><div class="eyebrow">Personal Portfolio · 2026</div><h1>Designing digital experiences, <em>creating visual stories.</em></h1><p class="lead">Hello, I'm Abigail Cahaya Kasih — an aspiring UI/UX Designer with an interest in creative multimedia, visual communication, and user-centered digital experiences.</p><div class="actions"><a class="pill" href="#work">Explore my work ↘</a><a class="outline" href="#contact">Get in touch</a></div></div><div class="portrait"><div class="portraitbox"><b>ACK</b><small>UI/UX · Creative · Multimedia</small></div></div></section>
-<section class="about section" id="about"><div class="wrap"><div class="sectionhead"><div><div class="kicker">01 / About me</div><h2>A little about my approach.</h2></div></div><div class="aboutgrid"><div class="aboutcopy"><p>I’m interested in creating digital products that are <strong>functional, intuitive, and visually engaging</strong>. My experience includes UI/UX design, user research, prototyping, and usability evaluation, alongside photography, content design, and visual documentation.</p><p>I enjoy turning ideas and user needs into clear design solutions, while bringing creativity and attention to detail into every project. I value collaboration, continuous learning, and thoughtful problem-solving.</p></div><div class="factgrid"><div class="fact"><b>UI/UX Design</b><span>Research · Wireframe · Prototype</span></div><div class="fact"><b>Creative Media</b><span>Photography · Content · Video</span></div><div class="fact"><b>Design Process</b><span>Design Thinking · Usability</span></div><div class="fact"><b>Collaboration</b><span>Communication · Teamwork</span></div></div></div></div></section>
-<section class="section" id="skills"><div class="wrap"><div class="sectionhead"><div><div class="kicker">02 / What I do</div><h2>Skills & competencies.</h2></div><p>A combination of design methods, digital tools, and creative skills to support end-to-end project work.</p></div><div class="skillsgrid">
-<div class="skill"><div class="num">01 — DESIGN & ANALYSIS</div><h3>UI/UX & Business Analysis</h3><p>Understanding user needs and translating them into structured, usable experiences.</p><div class="taglist"><span class="tag">Design Thinking</span><span class="tag">User Research</span><span class="tag">User Flow</span><span class="tag">Wireframing</span><span class="tag">Prototyping</span><span class="tag">Usability Testing</span><span class="tag">Process Analysis</span></div></div>
-<div class="skill"><div class="num">02 — DIGITAL TOOLS</div><h3>Technical & Software</h3><p>Tools for interface design, documentation, analysis, and basic web development.</p><div class="taglist"><span class="tag">Figma</span><span class="tag">Excel</span><span class="tag">Word</span><span class="tag">PowerPoint</span><span class="tag">Power BI</span><span class="tag">StarUML</span><span class="tag">Bizagi Modeler</span><span class="tag">React.js</span><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
-<div class="skill"><div class="num">03 — CREATIVE MEDIA</div><h3>Creative & Multimedia</h3><p>Visual storytelling and content production for digital and event communication.</p><div class="taglist"><span class="tag">Photography</span><span class="tag">Photo Editing</span><span class="tag">Video Editing</span><span class="tag">Graphic Design</span><span class="tag">Content Creation</span><span class="tag">Documentation</span></div></div>
-<div class="skill"><div class="num">04 — EVALUATION</div><h3>Research Methods</h3><p>Methods used to evaluate the quality of user experience and usability.</p><div class="taglist"><span class="tag">System Usability Scale (SUS)</span><span class="tag">User Experience Questionnaire (UEQ)</span></div></div>
-<div class="skill"><div class="num">05 — WORKING STYLE</div><h3>Professional Skills</h3><p>How I contribute to projects and work with others.</p><div class="taglist"><span class="tag">Communication</span><span class="tag">Problem Solving</span><span class="tag">Leadership</span><span class="tag">Team Coordination</span><span class="tag">Creativity</span><span class="tag">Teamwork</span></div></div>
-</div></div></section>
-<section class="projects section" id="work"><div class="wrap"><div class="sectionhead"><div><div class="kicker">03 / Selected work</div><h2>Projects & creative works.</h2></div><p>A selection of academic and professional experience. Visual previews are layout placeholders and can be replaced with your original screenshots and media.</p></div><div class="projectgrid">
-<article class="project"><div class="projectvisual"><div class="mock"><div class="mockside"></div><div class="mockmain"><div class="mockbar"></div><div class="mockcards"><i></i><i></i><i></i></div><div class="mockline"></div><div class="mockline" style="height:25px"></div></div></div></div><div class="projectbody"><div class="projectmeta">Final Project · UI/UX Design</div><h3>Inventory Asset Management Information System</h3><p>UI/UX design for an inventory asset management system at PT Flamboyan Gemajasa, using the Design Thinking approach. The proposed experience covers asset monitoring, asset management, borrowing and returns, and QR Code tracking for Admin and Employee roles.</p><div class="projectfoot"><span>Research · Prototype · Testing</span><span>01 ↗</span></div></div></article>
-<article class="project"><div class="projectvisual dark"><div class="visualnote"><strong>DECO</strong>Corporate Website UI/UX<br>Homepage · Company Profile · Product Catalog</div></div><div class="projectbody"><div class="projectmeta">Internship · 4 Months</div><h3>Corporate Website Design — PT Deco Internusa Cemerlang</h3><p>Contributed to the UI/UX design of a corporate website, including the homepage/dashboard, company vision and mission section, and product catalog.</p><div class="projectfoot"><span>Website · UI/UX</span><span>02 ↗</span></div></div></article>
-</div><p class="note">For the final project, add selected Figma screens, user flow, wireframes, prototype previews, and a brief explanation of the testing results. Do not publish confidential company information.</p></div></section>
-<section class="section" id="creative"><div class="wrap"><div class="sectionhead"><div><div class="kicker">04 / Creative practice</div><h2>Creative & multimedia.</h2></div><p>Use this section to showcase original visual work. Add your strongest examples rather than filling the gallery with every output.</p></div><div class="creativegrid">
-<article class="creative"><div class="creativevisual"><span>PHOTOGRAPHY<br>& VISUAL STORIES</span></div><div class="creativebody"><h3>Photography</h3><p>Event, activity, and visual documentation. Add 3–6 of your strongest photographs.</p></div></article>
-<article class="creative"><div class="creativevisual"><span>SOCIAL MEDIA<br>CONTENT DESIGN</span></div><div class="creativebody"><h3>Social Media & Graphic Design</h3><p>Content layouts, promotional designs, posters, and other visual communication materials.</p></div></article>
-<article class="creative"><div class="creativevisual"><span>VIDEO EDITING<br>& DOCUMENTATION</span></div><div class="creativebody"><h3>Video & Multimedia</h3><p>Short-form videos, event recaps, and edited documentation. Add links to published work where available.</p></div></article>
-</div></div></section>
-<section class="experience section" id="experience"><div class="wrap"><div class="sectionhead"><div><div class="kicker">05 / Experience</div><h2>Experience & involvement.</h2></div><p>Professional and organizational experiences that helped develop my design, communication, and collaboration skills.</p></div><div class="timeline">
-<div class="entry"><small>Internship · 4 months</small><h3>UI/UX Design Intern — PT Deco Internusa Cemerlang</h3><p>Contributed to corporate website interface design, including homepage/dashboard, company vision and mission, and product catalog. Exact internship dates can be added when confirmed.</p></div>
-<div class="entry"><small>Organization</small><h3>Head of Documentation Division — UKM PMK</h3><p>Organizational experience in the documentation division. Add the actual period and a concise description of your responsibilities, such as event photography, visual documentation, or content publication, if these were part of your role.</p></div>
-</div><div class="orggrid" style="margin-top:25px"><div class="org"><h3>HI-SPORT — Badminton</h3><p>Student activity involvement. Add your exact role, period, and contribution.</p></div><div class="org"><h3>HI-SPORT — Volleyball</h3><p>Student activity involvement. Add your exact role, period, and contribution.</p></div><div class="org"><h3>HIMA</h3><p>Student association experience. Add your exact position, period, and contribution.</p></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap contactrow"><div><div class="kicker">06 / Contact</div><h2>Let’s create something<br>meaningful together.</h2><p>I'm open to opportunities, collaborations, and conversations related to UI/UX design and creative multimedia.</p><p><strong>Email:</strong> [Add your professional email]<br><strong>LinkedIn:</strong> [Add your LinkedIn URL]<br><strong>Figma / Behance:</strong> [Add your portfolio link]</p></div><a class="pill" href="mailto:your.email@example.com">Say hello ↗</a></div></section>
-</main><footer class="wrap"><span>© 2026 Abigail Cahaya Kasih</span><span>Designed with purpose & curiosity.</span></footer>
-</body></html>
+<header><nav class="wrap">
+  <div class="brand">ABIGAIL<span>.</span></div>
+  <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#creative">Creative Works</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </div>
+</nav></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Portfolio · 2026</div>
+    <h1>Hi, I'm Abigail<br><span style="color:#4169a1">Cahaya Kasih.</span></h1>
+    <p>Information Systems graduate with an interest in UI/UX Design and Business Analysis. I create user-friendly digital experiences through interface design, research, and business process analysis.</p>
+    <div class="actions"><a class="btn" href="#projects">Explore My Work</a><a class="btn secondary" href="mailto:cahayakasihabigail@gmail.com">Contact Me</a></div>
+  </div>
+  <div class="portrait">
+    <img src="assets/profile.jpg" alt="Abigail Cahaya Kasih profile photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="img-placeholder" style="display:none">Add your portrait here<br><small>assets/profile.jpg</small></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Get to know me</div><h2>About Me</h2></div>
+  <div class="about-grid">
+    <div class="about-copy">
+      <p>I am an Information Systems graduate from Politeknik Caltex Riau with experience in UI/UX design and business process analysis. I use Figma to create website interfaces, wireframes, and interactive prototypes, and I am familiar with the Design Thinking approach and usability testing.</p>
+      <p>Alongside my interest in digital product design, I also have skills in photography, photo editing, video editing, visual documentation, and content creation. I enjoy combining analytical thinking with visual creativity to develop clear and useful experiences.</p>
+      <p><strong>Based in:</strong> Pekanbaru, Riau, Indonesia</p>
+    </div>
+    <div class="quick-facts">
+      <div class="fact"><strong>3.26 / 4.00</strong><span>GPA</span></div>
+      <div class="fact"><strong>2026</strong><span>Graduate year</span></div>
+      <div class="fact"><strong>UI/UX</strong><span>Design focus</span></div>
+      <div class="fact"><strong>615</strong><span>TOEIC Prediction</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="soft" id="experience"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Where I've worked</div><h2>Professional Experience</h2></div>
+  <div class="timeline">
+    <article class="timeline-item">
+      <div class="date">AUG 2024 – DEC 2025</div>
+      <div><h3>UI/UX Designer Intern</h3><div class="org">PT Deco Internusa Cemerlang</div>
+        <ul><li>Designed the UI/UX of the company's corporate website to showcase its business identity and information.</li><li>Created wireframes, website layouts, and interactive prototypes using Figma.</li><li>Designed the homepage, About Us section, and product catalog interface.</li><li>Focused on creating a professional, user-friendly, and visually appealing website experience.</li></ul>
+      </div>
+    </article>
+    <article class="timeline-item">
+      <div class="date">SEP 2025 – FEB 2026</div>
+      <div><h3>Junior Barista &amp; POS System Operator</h3><div class="org">Warra Coffee Shop</div>
+        <ul><li>Operated espresso and coffee machines to prepare beverages based on customer requests.</li><li>Answered menu inquiries and handled customer complaints politely and effectively.</li><li>Maintained bar tidiness, cleanliness, and sanitation in accordance with SOPs.</li></ul>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Selected work</div><h2>Featured Project</h2><p>A closer look at my academic project and approach to designing a practical digital solution.</p></div>
+  <article class="card project-card">
+    <div class="work-img">
+      <img src="assets/inventory-project.jpg" alt="Inventory Asset Management System UI/UX project" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="img-placeholder" style="display:none">Add your Figma screen or prototype preview<br><small>assets/inventory-project.jpg</small></div>
+    </div>
+    <div class="project-body">
+      <span class="tag">UI/UX Design</span><span class="tag">Final Project</span><span class="tag">Design Thinking</span>
+      <h3>Inventory Asset Management Information System</h3>
+      <p class="sub">PT Flamboyan Gemajasa · Dec 2025 – Sep 2026</p>
+      <p>Designed a website-based inventory asset management information system using the Design Thinking methodology. The project focused on understanding user needs and improving a manual inventory management process.</p>
+      <p><strong>My contributions:</strong> conducted user research, analyzed user needs, designed Admin and Employee dashboard interfaces and user flows, and created interactive Figma prototypes.</p>
+      <p><strong>Key features:</strong> asset management, borrowing and returning processes, asset status monitoring, and QR Code-based asset tracking.</p>
+      <p><strong>Usability evaluation:</strong> System Usability Scale (SUS) testing with 28 respondents.</p>
+    </div>
+  </article>
+</div></section>
+
+<section class="soft" id="creative"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Beyond interface design</div><h2>Creative Works</h2><p>Add selected examples of your own photography, social media designs, and video editing here. Replace the sample image paths with your work.</p></div>
+  <div class="creative-grid">
+    <article class="card creative-card"><div class="work-img"><img src="assets/photography.jpg" alt="Photography work" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="img-placeholder" style="display:none">Add photography sample<br><small>assets/photography.jpg</small></div></div><div class="project-body"><h3>Photography &amp; Photo Editing</h3><p>Selected photography and edited visuals.</p></div></article>
+    <article class="card creative-card"><div class="work-img"><img src="assets/social-media-design.jpg" alt="Social media design work" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="img-placeholder" style="display:none">Add social media design<br><small>assets/social-media-design.jpg</small></div></div><div class="project-body"><h3>Social Media &amp; Graphic Design</h3><p>Visual content and graphic design samples.</p></div></article>
+    <article class="card creative-card"><div class="work-img"><img src="assets/video-editing.jpg" alt="Video editing work" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="img-placeholder" style="display:none">Add video thumbnail<br><small>assets/video-editing.jpg</small></div></div><div class="project-body"><h3>Video Editing &amp; Multimedia</h3><p>Video projects and multimedia documentation.</p></div></article>
+  </div>
+</div></section>
+
+<section id="organization"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Campus involvement</div><h2>Organizational Experience</h2></div>
+  <div class="org-grid">
+    <article class="card"><h3>Head of Documentation Division</h3><div class="org">UKM PMK · 2023–2024</div><p>Led the documentation division, coordinated members, and managed documentation for various organizational events, including Easter celebrations, student fellowship activities, management inauguration, anniversary events, and charity visits.</p></article>
+    <article class="card"><h3>Member – HIMA Organization</h3><div class="org">2023–2024</div><p>Participated in HIMASISTIFO Festival 2023, Capacity Building HIMASISTIFO 2024, and Bisik SI HIMASISTIFO 2024.</p></article>
+    <article class="card"><h3>HI-SPORT / Sports Organization</h3><div class="org">2022–2024</div><p>Served as Head of Documentation for HI-SPORT Badminton activities in 2023 and 2024, and participated in the volleyball competition at PCR Sport Match 2022.</p></article>
+  </div>
+</div></section>
+
+<section class="soft" id="skills"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">What I can do</div><h2>Skills &amp; Competencies</h2></div>
+  <div class="skills-grid">
+    <article class="skill-card"><h3>UI/UX &amp; Business Analysis</h3><p>UI/UX Design, Design Thinking, User Research, User Flow, Wireframing, Prototyping, Usability Testing, Business Analysis, Business Process Analysis, Business Planning, Process Improvement.</p></article>
+    <article class="skill-card"><h3>Technical &amp; Software</h3><p>Figma, Microsoft Excel, Word, PowerPoint, Power BI, StarUML, Bizagi Modeler, React.js, HTML, CSS.</p></article>
+    <article class="skill-card"><h3>Creative &amp; Multimedia</h3><p>Photography, Photo Editing, Video Editing, Visual Documentation, Content Creation, Graphic Design.</p></article>
+    <article class="skill-card"><h3>Research Methods</h3><p>User Experience Questionnaire (UEQ), System Usability Scale (SUS).</p></article>
+    <article class="skill-card"><h3>Soft Skills</h3><p>Communication, Problem Solving, Leadership, Team Coordination, Creativity, Teamwork.</p></article>
+    <article class="skill-card"><h3>Languages</h3><p>Indonesian: Native<br>English: Limited Working Proficiency<br>TOEIC Prediction Test: 615/990 (Listening 225 · Reading 390)</p></article>
+  </div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Learning & development</div><h2>Certifications</h2></div>
+  <div class="cert-grid">
+    <article class="certificate"><h3>MikroTik Certified Network Associate (MTCNA)</h3><p>MikroTik · 2026</p></article>
+    <article class="certificate"><h3>Belajar Machine Learning untuk Pemula</h3><p>Dicoding Indonesia · 2024</p></article>
+    <article class="certificate"><h3>Memulai Pemrograman dengan Python</h3><p>Dicoding Indonesia · 2024</p></article>
+    <article class="certificate"><h3>Belajar Dasar Visualisasi Data</h3><p>Dicoding Indonesia · 2024</p></article>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" style="color:#a9c7ed">Let's connect</div><h2>Have a project in mind?</h2><p>Feel free to reach out for opportunities, collaborations, or a conversation about UI/UX design and creative multimedia.</p></div>
+  <div class="contact-grid">
+    <a href="mailto:cahayakasihabigail@gmail.com">Email Me</a>
+    <a href="tel:+6281990611421">+62 819-9061-1421</a>
+    <a href="https://www.linkedin.com/in/abigailckasih" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+    <a href="https://drive.google.com/drive/folders/1-NTQBR2Ubnlx2X1BIquWr6ALNgOLOTW-?usp=sharing" target="_blank" rel="noopener">Selected Works / Drive ↗</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Abigail Cahaya Kasih · Designed with care.</div></footer>
+</body>
+</html>
